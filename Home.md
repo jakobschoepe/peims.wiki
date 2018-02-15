@@ -1,6 +1,6 @@
 # The `bouncR` Package
 ***
-This wiki collects all required information on using the `bouncR` package.  
+This wiki collects all required information on how to use the `bouncR` package.  
 
 **How do I use `fitModel()`?**  
 See [[here|https://github.com/jakobschoepe/bouncR/wiki/Fit-a-model]].  
