@@ -1,2 +1,1 @@
-**Author:** Jakob Schöpe  
-**Last updated:** February 15, 2018
+**Last updated:** February 15, 2018 by Jakob Schöpe
