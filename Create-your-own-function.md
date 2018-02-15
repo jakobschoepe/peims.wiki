@@ -1,5 +1,3 @@
-# Create your own function
-
 All functions share the same arguments (`i`, `data`, `size`, `replace`) and structure. The first and the last call should remain unchanged. Derived model parameters should be stored in `FIT`.  
 
 **Example for stepwise regression**
