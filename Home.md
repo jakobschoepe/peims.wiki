@@ -1,3 +1,4 @@
+# The `bouncR` Package
 ***
 This wiki collects all required information on using the `bouncR` package.  
 
