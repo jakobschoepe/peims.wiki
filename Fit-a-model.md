@@ -1,7 +1,7 @@
 
 |Argument|Description|
 |---|---|
-|`f`|User-defined function (see [[here\|https://github.com/jakobschoepe/bouncR/wiki/Create-your-own-function]]; default: `NULL`).|
+|`f`|A user-defined function (see [[here\|https://github.com/jakobschoepe/bouncR/wiki/Create-your-own-function]]; default: `NULL`).|
 |`data`|A data frame containing the variables in the model (default: `NULL`).|
 |`size`|A positive integer giving the number of realizations to draw (default: `NULL`).|
 |`replace`|A logical constant indicating if sampling should be with replacement (default: `TRUE`).|
