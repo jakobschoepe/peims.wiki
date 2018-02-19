@@ -19,12 +19,12 @@ f <- function(i, data, size, replace) {
 
 ```r
 f <- function(i, data, size, replace) {
-       DATA <- data[base::sample(x = 1:base::nrow(data), size = size, replace = replace),]
+       data <- data[sample(x = 1:nrow(x = data), size = size, replace = replace),]
 
        # LEAST ABSOLUTE SHRINKAGE AND SELECTION OPERATOR
-       FIT <- stats::coef(glmnet::cv.glmnet(x = stats::model.matrix(mpg ~ ., data = DATA)[,-1], y = DATA[,"mpg"], family = gaussian, alpha = 1), s = "lambda.min")
+       fit <- coef(glmnet::cv.glmnet(x = model.matrix(mpg ~ ., data = data)[,-1], y = data[,"mpg"], family = gaussian, alpha = 1), s = "lambda.min")
 
-       return(list(DATA$id, FIT))
+       return(list(data$id, fit))
      }
 ```
 
@@ -32,11 +32,11 @@ f <- function(i, data, size, replace) {
 
 ```r
 f <- function(i, data, size, replace) {
-       DATA <- data[base::sample(x = 1:base::nrow(data), size = size, replace = replace),]
+       data <- data[sample(x = 1:nrow(x = data), size = size, replace = replace),]
 
        # MULTIVARIABLE FRACTIONAL POLYNOMIALS
-       FIT <- stats::coef(mfp::mfp(formula = mpg ~ ., family = gaussian, data = DATA))
+       fit <- coef(mfp::mfp(formula = mpg ~ ., family = gaussian, data = data))
 
-       return(list(DATA$id, FIT))
+       return(list(data$id, fit))
      }
 ```
