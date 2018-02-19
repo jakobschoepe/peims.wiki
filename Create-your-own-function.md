@@ -1,17 +1,17 @@
-All functions share the same arguments (`i`, `data`, `size`, `replace`) and structure. The first and the last call should remain unchanged. Derived model parameters should be stored in `FIT`.  
+All functions share the same arguments (`i`, `data`, `size`, `replace`) and structure. The first and the last call should remain unchanged. Derived model parameters should be stored in `fit`.  
 
 **Example for stepwise regression**
 
 ```r
 f <- function(i, data, size, replace) {
-       DATA <- data[base::sample(x = 1:base::nrow(data), size = size, replace = replace),]
+       data <- data[sample(x = 1:nrow(x = data), size = size, replace = replace),]
 
        # STEPWISE REGRESSION
-       null <- stats::glm(formula = mpg ~ 1, family = gaussian, data = DATA)
-       full <- stats::glm(formula = mpg ~ ., family = gaussian, data = DATA)
-       FIT <- stats::coef(stats::step(object = null, scope = list(upper = full), direction = "both", trace = 0, k = 2))
+       null <- glm(formula = mpg ~ 1, family = gaussian, data = data)
+       full <- glm(formula = mpg ~ ., family = gaussian, data = data)
+       fit <- coef(step(object = null, scope = list(upper = full), direction = "both", trace = 0, k = 2))
 
-       return(list(DATA$id, FIT))
+       return(list(data$id, fit))
      }
 ```
 
